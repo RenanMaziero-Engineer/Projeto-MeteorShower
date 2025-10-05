@@ -1,0 +1,6 @@
+#dentro deste arquivo são armazenados os pacotes e recursos 
+utilizados.#
+
+project dependencies:
+
+pygame==2.6.1
